@@ -1,4 +1,3 @@
-Welcome to the ax6ui-react-grid wiki!
-
+# ax6ui-react-grid
 
 - [state-정의](state-정의)

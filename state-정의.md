@@ -1,0 +1,6 @@
+- receivedList : 받은 목록
+- deletedList : 삭제된 목록
+- list : 표현할 목록
+- page : 페이징 정보
+- scrollLeft : 스크롤 X
+- scrollTop : 스크롤 Y
